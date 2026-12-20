@@ -113,7 +113,7 @@ Más dos cards CTA: **"¿Necesitas más velocidad?"** y **"¿Soluciones para tu 
 
 ## Cobertura
 
-**15 de 23** municipios del departamento de Olancho (≈65%). Mapa SVG (`olancho-map-styled.webp`) con overlay de puntos, líneas de conexión y paquetes animados (se pausan fuera de pantalla por rendimiento) + verificador de cobertura por municipio.
+**14 de 23** municipios del departamento de Olancho (≈61%). Mapa SVG (`olancho-map-styled.webp`) con overlay de puntos, líneas de conexión y paquetes animados (se pausan fuera de pantalla por rendimiento) + verificador de cobertura por municipio.
 
 ---
 
@@ -133,7 +133,7 @@ Más dos cards CTA: **"¿Necesitas más velocidad?"** y **"¿Soluciones para tu 
 
 - `site: https://olanchonet.com` en `astro.config.mjs`.
 - **Canonical** y OG/Twitter absolutas por página (`Layout.astro`).
-- **JSON-LD `InternetServiceProvider`** (`LocalBusinessSchema.astro`): nombre legal, dirección, geo (`14.6776264, -86.2116899`), 15 municipios en `areaServed`, horarios, contacto y redes.
+- **JSON-LD `InternetServiceProvider`** (`LocalBusinessSchema.astro`): nombre legal, dirección, geo (`14.6776264, -86.2116899`), 14 municipios en `areaServed`, horarios, contacto y redes.
 - `public/sitemap.xml` (/, /nosotros/, /carreras/) + `public/robots.txt`.
 - Imágenes de galería en WebP; `og-image.png` 1200×630.
 

@@ -2,7 +2,7 @@
 
 > Proveedor de internet por fibra óptica en el departamento de Olancho, Honduras.
 > Oficina central en Juticalpa. Servicio residencial y empresarial, Televisión
-> Digital y soporte técnico local en 15 municipios. Razón social: Olancho Net
+> Digital y soporte técnico local en 14 municipios. Razón social: Olancho Net
 > S.R.L. de C.V. Red propia GPON con más de 250 km de fibra. ASN 269973.
 
 ## Servicios
@@ -18,9 +18,9 @@
 - Velocidades disponibles: desde 50 Mbps hasta 500 Mbps
 - Otras velocidades y planes empresariales: cotización por WhatsApp
 
-## Cobertura (15 municipios de Olancho)
+## Cobertura (14 municipios de Olancho)
 Juticalpa, Campamento, El Rosario, Gualaco, Guarizama, Guata, Jano, La Unión,
-Mangulile, Manto, Salamá, San Esteban, San Francisco de la Paz, Silca y Yocón.
+Manto, Salamá, San Esteban, San Francisco de la Paz, Silca y Yocón.
 
 ## Horario
 Oficina: lunes a sábado, 8:00 a 17:00. Soporte técnico todos los días.
