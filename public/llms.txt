@@ -1,0 +1,37 @@
+# OlanchoNet
+
+> Proveedor de internet por fibra óptica en el departamento de Olancho, Honduras.
+> Oficina central en Juticalpa. Servicio residencial y empresarial, Televisión
+> Digital y soporte técnico local en 15 municipios. Razón social: Olancho Net
+> S.R.L. de C.V. Red propia GPON con más de 250 km de fibra. ASN 269973.
+
+## Servicios
+- Internet residencial por fibra óptica de 50 a 500 Mbps, instalación incluida, sin contrato de permanencia
+- Fibra empresarial: ancho de banda simétrico, IP fija, SLA y atención prioritaria 24/7
+- Televisión Digital: canales nacionales e internacionales en HD
+- Enlaces inalámbricos punto a punto y multipunto
+- Diseño e implementación de redes para empresas y proyectos públicos
+
+## Planes residenciales (precio mensual, lempiras)
+- 100 Mbps + Televisión: L 650 al mes
+- 200 Mbps: L 900 al mes
+- Velocidades disponibles: desde 50 Mbps hasta 500 Mbps
+- Otras velocidades y planes empresariales: cotización por WhatsApp
+
+## Cobertura (15 municipios de Olancho)
+Juticalpa, Campamento, El Rosario, Gualaco, Guarizama, Guata, Jano, La Unión,
+Mangulile, Manto, Salamá, San Esteban, San Francisco de la Paz, Silca y Yocón.
+
+## Horario
+Oficina: lunes a sábado, 8:00 a 17:00. Soporte técnico todos los días.
+
+## Contacto
+- Teléfono y WhatsApp: +504 2705-9800
+- Correo: ventas@olanchonet.com
+- Dirección: Residencial Álamos #2, Juticalpa, Olancho, CP 16101, Honduras
+- Instagram y Facebook: @olanchonet
+
+## Páginas
+- Inicio, servicios, planes y cobertura: https://olanchonet.com/
+- Historia de la empresa: https://olanchonet.com/nosotros/
+- Empleo: https://olanchonet.com/carreras/

@@ -4,24 +4,41 @@
 // and its coverage footprint across Olancho.
 const servedMunicipalities = [
   'Juticalpa', 'Campamento', 'El Rosario', 'Gualaco', 'Guarizama', 'Guata',
-  'Jano', 'La Unión', 'Manto', 'Salamá', 'San Esteban',
+  'Jano', 'La Unión', 'Mangulile', 'Manto', 'Salamá', 'San Esteban',
   'San Francisco de la Paz', 'Silca', 'Yocón',
+];
+
+const plans = [
+  {
+    name: '100 Megas + TV',
+    description: 'Internet por fibra óptica de 100 Mbps con Televisión incluida. Instalación incluida, sin contrato de permanencia.',
+    price: '650',
+    service: 'Internet residencial 100 Mbps + TV',
+  },
+  {
+    name: '200 Megas',
+    description: 'Internet por fibra óptica de 200 Mbps. Instalación incluida, sin contrato de permanencia.',
+    price: '900',
+    service: 'Internet residencial 200 Mbps',
+  },
 ];
 
 const schema = {
   '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
+  '@type': 'InternetServiceProvider',
   '@id': 'https://olanchonet.com/#business',
   name: 'OlanchoNet',
+  alternateName: ['Olancho Net', 'Olancho Networks'],
   legalName: 'Olancho Net S.R.L. de C.V.',
   url: 'https://olanchonet.com',
   logo: 'https://olanchonet.com/images/logo-color.svg',
   image: 'https://olanchonet.com/images/og-image.png',
   description:
-    'Proveedor de Internet por fibra óptica en el departamento de Olancho, Honduras. Cobertura en 14 municipios, planes residenciales y empresariales, Televisión Digital y soporte técnico local.',
+    'Proveedor de Internet por fibra óptica en el departamento de Olancho, Honduras. Planes residenciales de 50 a 500 Mbps y empresariales, Televisión Digital y soporte técnico local en 15 municipios.',
   telephone: '+504 2705-9800',
   email: 'ventas@olanchonet.com',
-  priceRange: '$$',
+  foundingDate: '2015',
+  priceRange: 'L 650 – L 900 al mes',
   currenciesAccepted: 'HNL',
   address: {
     '@type': 'PostalAddress',
@@ -36,7 +53,33 @@ const schema = {
     latitude: 14.6776264,
     longitude: -86.2116899,
   },
-  areaServed: servedMunicipalities.map((name) => ({ '@type': 'City', name })),
+  areaServed: servedMunicipalities.map((name) => ({
+    '@type': 'City',
+    name,
+    containedInPlace: { '@type': 'AdministrativeArea', name: 'Olancho' },
+  })),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Planes de internet residencial',
+    itemListElement: plans.map((p) => ({
+      '@type': 'Offer',
+      name: p.name,
+      description: p.description,
+      price: p.price,
+      priceCurrency: 'HNL',
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        price: p.price,
+        priceCurrency: 'HNL',
+        unitText: 'MON',
+      },
+      itemOffered: { '@type': 'Service', name: p.service },
+    })),
+  },
+  makesOffer: ['Fibra Empresarial', 'Televisión Digital', 'Enlaces Inalámbricos', 'Diseño de Redes'].map((name) => ({
+    '@type': 'Offer',
+    itemOffered: { '@type': 'Service', name, provider: { '@id': 'https://olanchonet.com/#business' } },
+  })),
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
@@ -49,14 +92,15 @@ const schema = {
     {
       '@type': 'ContactPoint',
       telephone: '+504 2705-9800',
-      contactType: 'customer service',
+      contactType: 'sales',
       areaServed: 'HN',
       availableLanguage: ['es'],
     },
   ],
   sameAs: [
     'https://www.facebook.com/olanchonet',
-    'https://instagram.com/olanchonet',
+    'https://www.instagram.com/olanchonet',
+    'https://www.peeringdb.com/asn/269973',
     'https://wa.me/50427059800',
   ],
 };
